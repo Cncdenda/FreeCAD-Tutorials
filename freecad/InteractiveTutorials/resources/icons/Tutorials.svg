@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sim2Part Tutorial: an open book with a pointer (a tutorial that shows where to click). Placeholder, 64x64. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d3dce8"/>
+    </linearGradient>
+  </defs>
+  <!-- cover -->
+  <path d="M4 14 L32 18 L60 14 L60 52 L32 56 L4 52 Z" fill="#204a87" stroke="#0b2a55" stroke-width="2" stroke-linejoin="round"/>
+  <!-- pages -->
+  <path d="M8 10 Q20 9 31 15 L31 51 Q20 45 8 47 Z" fill="url(#page)" stroke="#2e3436" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M56 10 Q44 9 33 15 L33 51 Q44 45 56 47 Z" fill="url(#page)" stroke="#2e3436" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- lines of text on the left page -->
+  <path d="M12 19 L26 21 M12 25 L26 27 M12 31 L26 33 M12 37 L22 38" stroke="#729fcf" stroke-width="2" stroke-linecap="round"/>
+  <!-- a step marker on the right page -->
+  <circle cx="44" cy="22" r="5" fill="#4e9a06" stroke="#2c5d02" stroke-width="1.5"/>
+  <path d="M41.5 22 L43.5 24 L46.8 20" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- pointer -->
+  <path d="M38 30 L38 56 L44 50 L48 60 L52 58 L48 48 L56 48 Z" fill="#fce94f" stroke="#2e3436" stroke-width="2" stroke-linejoin="round"/>
+</svg>
