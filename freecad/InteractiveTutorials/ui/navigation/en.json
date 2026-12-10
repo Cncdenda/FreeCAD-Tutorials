@@ -1,0 +1,84 @@
+{
+  "other": {
+    "name": "your setting",
+    "turn": "see the tip below",
+    "move": "see the tip below",
+    "zoom": "**turn the mouse wheel**",
+    "note": ""
+  },
+  "styles": {
+    "Gui::BlenderNavigationStyle": {
+      "name": "Blender",
+      "turn": "**hold the mouse wheel and drag**",
+      "move": "**Shift + hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::CADNavigationStyle": {
+      "name": "CAD",
+      "turn": "**hold the mouse wheel, press the left button as well and drag**",
+      "move": "**hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::GestureNavigationStyle": {
+      "name": "Gesture",
+      "turn": "**hold the left button and drag**",
+      "move": "**hold the right button and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::InventorNavigationStyle": {
+      "name": "OpenInventor",
+      "turn": "**hold the left button and drag**",
+      "move": "**hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**",
+      "note": "With this style you select with **Ctrl + click**."
+    },
+    "Gui::MayaGestureNavigationStyle": {
+      "name": "Maya-Gesture",
+      "turn": "**Alt + hold the left button and drag**",
+      "move": "**Alt + hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::OpenCascadeNavigationStyle": {
+      "name": "OpenCascade",
+      "turn": "**Ctrl + hold the right button and drag**",
+      "move": "**hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::OpenSCADNavigationStyle": {
+      "name": "OpenSCAD",
+      "turn": "**hold the left button and drag**",
+      "move": "**hold the right button and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::RevitNavigationStyle": {
+      "name": "Revit",
+      "turn": "**Shift + hold the mouse wheel and drag**",
+      "move": "**hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::SiemensNXNavigationStyle": {
+      "name": "Siemens NX",
+      "turn": "**hold the mouse wheel and drag**",
+      "move": "**Shift + hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::SolidWorksNavigationStyle": {
+      "name": "SolidWorks",
+      "turn": "**hold the mouse wheel and drag**",
+      "move": "**Ctrl + hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::TinkerCADNavigationStyle": {
+      "name": "TinkerCAD",
+      "turn": "**hold the right button and drag**",
+      "move": "**hold the mouse wheel and drag**",
+      "zoom": "**turn the mouse wheel**"
+    },
+    "Gui::TouchpadNavigationStyle": {
+      "name": "Touchpad",
+      "turn": "**hold Alt and move your finger**",
+      "move": "**hold Shift and move your finger**",
+      "zoom": "**hold Ctrl + Shift and move your finger (or Page Up / Page Down)**"
+    }
+  }
+}

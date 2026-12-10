@@ -5,7 +5,7 @@
 # An older version still works, but gets a friendly hint once per session; nothing is blocked.
 import FreeCAD
 
-from .i18n import tr
+from .i18n import t
 
 MADE_WITH = (26, 3)
 _shown = False
@@ -25,13 +25,7 @@ def text():
     have = version()
     if have >= MADE_WITH:
         return ""
-    return tr(
-        "Die Tutorials sind mit FreeCAD 26.3 gemacht. Du hast FreeCAD %d.%d.\n\n"
-        "Du kannst es trotzdem versuchen. Wenn etwas nicht klappt oder anders aussieht, "
-        "installiere bitte FreeCAD 26.3 – gerade wer neu lernt, fängt am besten mit der aktuellen Version an." % have,
-        "The tutorials are made with FreeCAD 26.3. You have FreeCAD %d.%d.\n\n"
-        "You can try anyway. If something does not work or looks different, please install FreeCAD 26.3 – "
-        "especially when you are new, the current version is the best start." % have)
+    return t("version_text", made="%d.%d" % MADE_WITH, have="%d.%d" % have)
 
 
 def hint_once():
@@ -41,4 +35,4 @@ def hint_once():
         return
     _shown = True
     from .qt import QtWidgets
-    QtWidgets.QMessageBox.information(None, tr("Hinweis zur Version", "About the version"), hint)
+    QtWidgets.QMessageBox.information(None, t("version_title"), hint)

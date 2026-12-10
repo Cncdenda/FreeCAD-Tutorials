@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Sim2Part Tutorial: an open book with a pointer (a tutorial that shows where to click). Placeholder, 64x64. -->
+<!-- Interactive FreeCAD Tutorials: an open book with a pointer (a tutorial that shows where to click). Placeholder, 64x64. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
   <defs>
     <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">

@@ -2,9 +2,20 @@
 
 Step-by-step tutorials inside FreeCAD for beginners: a panel on the right shows each step with text and a picture,
 checks by itself whether the step is done, moves on, and gives a friendly hint when something else was chosen.
-Every lesson starts in a new document, so your own files are never touched. Offline, no AI, no account.
+Every lesson starts in a new document, so your own files are never touched. Works offline – no AI service, no account needed.
 
-> **Status: early development.** The command and the version check are in place; the tutorial panel follows.
+> **Status: early development.** Two tutorials so far, in English and German.
+
+## Tutorials
+
+- **Your first sketch – a round base:** workbench, body, sketch, circle, diameter, pad (50 mm × 30 mm).
+  Includes the lesson below, which you can skip if you know it.
+- **Moving the view:** fit all, turn, move, zoom and fixed views – explained for your own mouse
+  navigation style (Blender, CAD, Gesture, …).
+
+Each step checks itself: when it is done, the tutorial moves on. Chose something else? A hint says what
+was meant. Undone a step (Ctrl+Z, Cancel)? The tutorial goes back with you. Command names and keyboard
+shortcuts are taken from your own FreeCAD.
 
 ## Made with FreeCAD 26.3
 
@@ -16,7 +27,8 @@ please use FreeCAD 26.3.
 Help menu → **Tutorials**
 
 - **Click:** choose a tutorial and follow it.
-- **Shift+click:** creator mode – record and edit your own tutorials (in development).
+- **Shift+click:** creator mode – steps do not move on by themselves, and pictures for each step can be taken
+  (button with a delay for open menus, or **F12** at once). Writing your own tutorials: see [FORMAT.md](FORMAT.md).
 
 ## Install
 

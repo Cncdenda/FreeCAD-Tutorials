@@ -8,7 +8,7 @@
 import FreeCAD
 
 from . import ICONS
-from .i18n import tr
+from .i18n import t
 from .qt import QtCore, QtWidgets
 
 NAME = "InteractiveTutorials_Open"
@@ -23,13 +23,9 @@ class TutorialsCommand:
         return {
             "Pixmap": ICONS + "/Tutorials.svg",
             # The part after the tab is shown in the menu's right column, where "Shift+F1" stands for What's This?
-            "MenuText": tr("Tutorials\tUmschalt: Ersteller", "Tutorials\tShift: Creator"),
-            "StatusTip": tr("Klick: Tutorial wählen. Umschalt+Klick: Ersteller.",
-                            "Click: choose a tutorial. Shift+click: creator."),
-            "ToolTip": tr("Klick: ein Tutorial wählen und Schritt für Schritt mitmachen.\n"
-                          "Umschalt+Klick: Ersteller – Tutorials aufnehmen und bearbeiten.",
-                          "Click: choose a tutorial and follow it step by step.\n"
-                          "Shift+click: Creator – record and edit tutorials."),
+            "MenuText": t("menu_text"),
+            "StatusTip": t("status_tip"),
+            "ToolTip": t("tool_tip"),
         }
 
     def IsActive(self):

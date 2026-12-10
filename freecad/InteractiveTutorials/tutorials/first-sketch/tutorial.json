@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "id": "first-sketch",
+  "freecad": "26.3",
+  "workbench": "PartWorkbench",
+  "start": null,
+  "steps": [
+    {
+      "key": "welcome"
+    },
+    {
+      "key": "workbench",
+      "check": {
+        "type": "workbench",
+        "name": "PartDesignWorkbench"
+      }
+    },
+    {
+      "key": "body",
+      "check": {
+        "type": "object",
+        "typeid": "PartDesign::Body",
+        "cmd": "PartDesign_Body"
+      }
+    },
+    {
+      "key": "sketch",
+      "check": {
+        "type": "sketch_started",
+        "cmd": "PartDesign_NewSketch",
+        "inactive_body": "body"
+      }
+    },
+    {
+      "include": "view-navigation",
+      "ask": true
+    },
+    {
+      "key": "plane",
+      "check": {
+        "type": "sketch_plane",
+        "plane": "XY_Plane"
+      }
+    },
+    {
+      "key": "circle",
+      "check": {
+        "type": "geometry",
+        "kind": "Circle",
+        "cmd": "Sketcher_CreateCircle",
+        "on_origin": true
+      }
+    },
+    {
+      "key": "diameter",
+      "check": {
+        "type": "constraint",
+        "kind": "Diameter",
+        "value": 50,
+        "cmd": "Sketcher_Dimension"
+      }
+    },
+    {
+      "key": "close",
+      "check": {
+        "type": "sketch_closed"
+      }
+    },
+    {
+      "key": "pad",
+      "check": {
+        "type": "object",
+        "typeid": "PartDesign::Pad",
+        "cmd": "PartDesign_Pad"
+      }
+    },
+    {
+      "key": "length",
+      "check": {
+        "type": "feature",
+        "typeid": "PartDesign::Pad",
+        "property": "Length",
+        "value": 30,
+        "cmd": "PartDesign_Pad",
+        "avoid": {
+          "typeid": "PartDesign::Pocket",
+          "cmd": "PartDesign_Pocket"
+        }
+      }
+    },
+    {
+      "key": "done"
+    }
+  ]
+}

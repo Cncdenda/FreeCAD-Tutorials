@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "id": "view-navigation",
+  "freecad": "26.3",
+  "workbench": "",
+  "start": "start.FCStd",
+  "start_view": {
+    "zoom": 8
+  },
+  "steps": [
+    {
+      "key": "fit",
+      "alone": true,
+      "check": {
+        "type": "view_zoom"
+      }
+    },
+    {
+      "key": "turn",
+      "image": false,
+      "check": {
+        "type": "view_turn"
+      }
+    },
+    {
+      "key": "move",
+      "image": false,
+      "check": {
+        "type": "view_move"
+      }
+    },
+    {
+      "key": "zoom",
+      "image": false,
+      "check": {
+        "type": "view_zoom"
+      }
+    },
+    {
+      "key": "views",
+      "check": {
+        "type": "view_standard"
+      }
+    },
+    {
+      "key": "done",
+      "alone": true
+    }
+  ]
+}

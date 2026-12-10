@@ -1,0 +1,84 @@
+{
+  "other": {
+    "name": "deine Einstellung",
+    "turn": "siehe Tipp unten",
+    "move": "siehe Tipp unten",
+    "zoom": "**Mausrad drehen**",
+    "note": ""
+  },
+  "styles": {
+    "Gui::BlenderNavigationStyle": {
+      "name": "Blender",
+      "turn": "**Mausrad gedrückt halten und ziehen**",
+      "move": "**Umschalt + Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::CADNavigationStyle": {
+      "name": "CAD",
+      "turn": "**Mausrad gedrückt halten, dazu die linke Taste drücken und ziehen**",
+      "move": "**Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::GestureNavigationStyle": {
+      "name": "Gesture",
+      "turn": "**linke Maustaste gedrückt halten und ziehen**",
+      "move": "**rechte Maustaste gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::InventorNavigationStyle": {
+      "name": "OpenInventor",
+      "turn": "**linke Maustaste gedrückt halten und ziehen**",
+      "move": "**Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**",
+      "note": "Auswählen geht bei dieser Steuerung mit **Strg + Klick**."
+    },
+    "Gui::MayaGestureNavigationStyle": {
+      "name": "Maya-Gesture",
+      "turn": "**Alt + linke Maustaste gedrückt halten und ziehen**",
+      "move": "**Alt + Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::OpenCascadeNavigationStyle": {
+      "name": "OpenCascade",
+      "turn": "**Strg + rechte Maustaste gedrückt halten und ziehen**",
+      "move": "**Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::OpenSCADNavigationStyle": {
+      "name": "OpenSCAD",
+      "turn": "**linke Maustaste gedrückt halten und ziehen**",
+      "move": "**rechte Maustaste gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::RevitNavigationStyle": {
+      "name": "Revit",
+      "turn": "**Umschalt + Mausrad gedrückt halten und ziehen**",
+      "move": "**Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::SiemensNXNavigationStyle": {
+      "name": "Siemens NX",
+      "turn": "**Mausrad gedrückt halten und ziehen**",
+      "move": "**Umschalt + Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::SolidWorksNavigationStyle": {
+      "name": "SolidWorks",
+      "turn": "**Mausrad gedrückt halten und ziehen**",
+      "move": "**Strg + Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::TinkerCADNavigationStyle": {
+      "name": "TinkerCAD",
+      "turn": "**rechte Maustaste gedrückt halten und ziehen**",
+      "move": "**Mausrad gedrückt halten und ziehen**",
+      "zoom": "**Mausrad drehen**"
+    },
+    "Gui::TouchpadNavigationStyle": {
+      "name": "Touchpad",
+      "turn": "**Alt halten und den Finger bewegen**",
+      "move": "**Umschalt halten und den Finger bewegen**",
+      "zoom": "**Strg + Umschalt halten und den Finger bewegen (oder Bild↑ / Bild↓)**"
+    }
+  }
+}
