@@ -2,7 +2,20 @@
   "format": 1,
   "id": "view-navigation",
   "freecad": "26.3",
+  "pictures": "en",
   "workbench": "",
+  "topics": [
+    "SketcherWorkbench"
+  ],
+  "tags": [
+    "beginner",
+    "view",
+    "navigation",
+    "mouse",
+    "zoom",
+    "rotate"
+  ],
+  "icon": "Std_ViewIsometric",
   "start": "start.FCStd",
   "start_view": {
     "zoom": 8

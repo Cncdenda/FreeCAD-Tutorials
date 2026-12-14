@@ -17,6 +17,14 @@ Each step checks itself: when it is done, the tutorial moves on. Chose something
 was meant. Undone a step (Ctrl+Z, Cancel)? The tutorial goes back with you. Command names and keyboard
 shortcuts are taken from your own FreeCAD.
 
+## The panel
+
+- Width S, M or L, font size smaller or larger, text colours of your choice
+- Save and exit at any step; the next start offers to go on from there
+- A button to report a problem: a text to copy and the link to the forum
+- Languages: as FreeCAD, or chosen in the list; flags show which languages a tutorial has
+- The list can be searched by title, tag or command (e.g. "sketch" or "vf") and filtered by workbench
+
 ## Made with FreeCAD 26.3
 
 Texts and pictures match FreeCAD 26.3. Other versions get a friendly hint; if something looks different,
@@ -27,8 +35,16 @@ please use FreeCAD 26.3.
 Help menu → **Tutorials**
 
 - **Click:** choose a tutorial and follow it.
-- **Shift+click:** creator mode – steps do not move on by themselves, and pictures for each step can be taken
-  (button with a delay for open menus, or **F12** at once). Writing your own tutorials: see [FORMAT.md](FORMAT.md).
+- **Shift+click:** creator mode, for making and editing tutorials:
+  - **New tutorial:** a name (the folder) and a title (what users see in the list)
+  - **Record step:** do the step in FreeCAD, then **Save step**; the text is suggested and can be edited
+    right in the panel, with a search for commands and shortcuts
+  - Pictures per step: save them with your own screenshot tool, then click **Refresh**
+  - Icon, workbenches and tags; other tutorials included as lessons; an optional introduction
+  - **Check tutorial:** missing pictures and texts, unknown commands, gaps in the languages
+  - **Reset progress**, **Delete tutorial** (into the recycle bin)
+
+  In creator mode the steps do not move on by themselves. The file format: see [FORMAT.md](FORMAT.md).
 
 ## Install
 
@@ -38,3 +54,6 @@ FreeCAD's `Mod` folder (Windows: `%APPDATA%\FreeCAD\v26-3\Mod\FreeCAD-Tutorials`
 ## License
 
 LGPL-2.1-or-later, see [LICENSE](LICENSE). © 2026 Daniel Parr
+
+The language flags in `resources/flags` are from [flag-icons](https://github.com/lipis/flag-icons) by
+Panayiotis Lipiridis, MIT License (see `resources/flags/LICENSE-flag-icons.txt`).

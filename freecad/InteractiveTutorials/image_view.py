@@ -3,6 +3,7 @@
 #
 # The picture of a step: fitted to the panel's width; a click shows it large, another click makes it small again.
 # A missing picture gets a placeholder with the step's title (pictures are recorded later).
+# Several pictures (e.g. the closed list, then the open one) are shown one below the other, with an arrow between.
 import os
 
 from .i18n import t
@@ -21,6 +22,44 @@ def placeholder(title):
                      "%s\n\n%s" % (t("image_missing"), title))
     painter.end()
     return pixmap
+
+
+ARROW = 90  # height of the arrow between two pictures, in pixels of the joined picture
+
+
+def joined(pixmaps):
+    """One picture from several: each in its own size (they come from the same screen), centred, one below
+    the other, an arrow between. A narrow one (an open list) is not blown up to the width of a wide one."""
+    if len(pixmaps) == 1:
+        return pixmaps[0]
+    width = max(pixmap.width() for pixmap in pixmaps)
+    scaled = pixmaps
+    result = QtGui.QPixmap(width, sum(p.height() for p in scaled) + ARROW * (len(scaled) - 1))
+    result.fill(QtCore.Qt.transparent)
+    painter = QtGui.QPainter(result)
+    painter.setRenderHint(QtGui.QPainter.Antialiasing)
+    y = 0
+    for i, pixmap in enumerate(scaled):
+        painter.drawPixmap((width - pixmap.width()) // 2, y, pixmap)
+        y += pixmap.height()
+        if i < len(scaled) - 1:
+            _arrow(painter, width / 2, y + ARROW * 0.15, y + ARROW * 0.85)
+            y += ARROW
+    painter.end()
+    return result
+
+
+def _arrow(painter, x, top, bottom):
+    color = QtGui.QColor("#f0382f")  # the red of the frames in the pictures
+    head = (bottom - top) * 0.5
+    pen = QtGui.QPen(color, head * 0.35, QtCore.Qt.SolidLine, QtCore.Qt.RoundCap)
+    painter.setPen(pen)
+    painter.drawLine(QtCore.QPointF(x, top), QtCore.QPointF(x, bottom - head * 0.6))
+    painter.setPen(QtCore.Qt.NoPen)
+    painter.setBrush(color)
+    painter.drawPolygon(QtGui.QPolygonF([QtCore.QPointF(x - head * 0.8, bottom - head),
+                                         QtCore.QPointF(x + head * 0.8, bottom - head),
+                                         QtCore.QPointF(x, bottom)]))
 
 
 class Large(QtWidgets.QDialog):
@@ -47,28 +86,42 @@ class ImageView(QtWidgets.QLabel):
     def __init__(self):
         super().__init__()
         self._pixmap = None
+        self._share = 1.0  # the part of the panel's width the picture takes ("image_width" of the step)
         self.setAlignment(QtCore.Qt.AlignCenter)
         self.setCursor(QtCore.Qt.PointingHandCursor)
         self.setToolTip(t("image_tip"))
         self.setSizePolicy(QtWidgets.QSizePolicy.Ignored, QtWidgets.QSizePolicy.Fixed)
 
-    def show_image(self, path, title):
-        self.setVisible(path is not None)  # None: the step has no picture at all
-        if path is None:
+    def set_share(self, percent):
+        """The picture's width in percent of the panel (30-100; None: 100)."""
+        self._share = max(30, min(100, int(percent or 100))) / 100.0
+        self._fit()
+
+    def show_image(self, paths, title):
+        """paths: the step's pictures in order (one path is fine, too), or None: the step has no picture."""
+        self.setVisible(paths is not None)
+        if paths is None:
             self._pixmap = None
             return
-        self._pixmap = QtGui.QPixmap(path) if path and os.path.exists(path) else QtGui.QPixmap()
-        if self._pixmap.isNull():
-            self._pixmap = placeholder(title)
+        if isinstance(paths, str):
+            paths = [paths]
+        pixmaps = []
+        for path in paths:
+            pixmap = QtGui.QPixmap(path) if path and os.path.exists(path) else QtGui.QPixmap()
+            pixmaps.append(placeholder(title) if pixmap.isNull() else pixmap)
+        self._count = len(pixmaps)
+        self._pixmap = joined(pixmaps)
         self._fit()
 
     def _fit(self):
         if not self._pixmap:
             return
-        width = max(100, self.width())
-        # a tall picture would push the text far down: at most 3/4 of the width high
-        shown = self._pixmap.scaled(width, int(width * 0.75), QtCore.Qt.KeepAspectRatio, QtCore.Qt.SmoothTransformation)
-        self._fitted = width
+        full = max(100, self.width())
+        width = int(full * self._share)
+        # a tall picture would push the text far down: at most 3/4 of the width high (more for several pictures)
+        high = 0.75 if getattr(self, "_count", 1) == 1 else 1.4
+        shown = self._pixmap.scaled(width, int(full * high), QtCore.Qt.KeepAspectRatio, QtCore.Qt.SmoothTransformation)
+        self._fitted = full
         self.setPixmap(shown)
         self.setFixedHeight(shown.height())
 

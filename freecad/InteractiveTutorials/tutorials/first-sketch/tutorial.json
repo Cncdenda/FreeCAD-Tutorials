@@ -2,7 +2,22 @@
   "format": 1,
   "id": "first-sketch",
   "freecad": "26.3",
+  "pictures": "en",
   "workbench": "PartWorkbench",
+  "topics": [
+    "PartDesignWorkbench",
+    "SketcherWorkbench"
+  ],
+  "tags": [
+    "beginner",
+    "sketch",
+    "circle",
+    "dimension",
+    "pad",
+    "cylinder"
+  ],
+  "after": "view-navigation",
+  "icon": "Sketcher_CreateCircle",
   "start": null,
   "steps": [
     {

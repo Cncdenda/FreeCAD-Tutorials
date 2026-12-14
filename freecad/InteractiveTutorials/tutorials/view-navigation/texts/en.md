@@ -11,6 +11,7 @@ The view is far too close right now – you can hardly see anything.
 
 Press {key:Std_ViewFitAll} – the keys one after the other, not together. Everything is back in view.
 
+
 Remember it: it always helps when you are lost.
 
 ## turn | Turn the view

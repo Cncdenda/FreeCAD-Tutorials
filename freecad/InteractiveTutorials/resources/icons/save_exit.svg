@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 64">
+  <!-- floppy disk -->
+  <path d="M6 8 H40 L50 18 V56 H6 Z" fill="#3d7fc4" stroke="#cfe3f5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="15" y="10" width="22" height="14" rx="1" fill="#cfe3f5"/>
+  <rect x="30" y="12" width="5" height="10" fill="#3d7fc4"/>
+  <rect x="13" y="34" width="30" height="20" rx="2" fill="#eef5fb"/>
+  <!-- "&": save AND leave -->
+  <text x="65" y="53" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#e6edf3">&amp;</text>
+  <!-- emergency exit: green sign, running figure, door -->
+  <g transform="translate(20 0)">
+    <rect x="58" y="6" width="50" height="52" rx="5" fill="#1f9d55"/>
+    <rect x="88" y="14" width="14" height="36" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="74" cy="17" r="4.5" fill="#ffffff"/>
+    <path d="M72 24 L68 36 L76 40 L74 50 M68 36 L62 42 M72 26 L80 31 L86 28 M76 40 L84 46" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

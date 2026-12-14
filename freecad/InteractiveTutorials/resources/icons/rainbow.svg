@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30">
+  <g fill="none" stroke-width="4">
+    <path d="M4 28 A20 20 0 0 1 44 28" stroke="#e53935"/>
+    <path d="M8 28 A16 16 0 0 1 40 28" stroke="#fb8c00"/>
+    <path d="M12 28 A12 12 0 0 1 36 28" stroke="#fdd835"/>
+    <path d="M16 28 A8 8 0 0 1 32 28" stroke="#43a047"/>
+    <path d="M20 28 A4 4 0 0 1 28 28" stroke="#1e88e5"/>
+  </g>
+</svg>

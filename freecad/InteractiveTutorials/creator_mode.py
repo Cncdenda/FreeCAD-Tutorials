@@ -2,7 +2,7 @@
 # SPDX-FileCopyrightText: 2026 Daniel Parr
 #
 # Creator mode (Shift+click on "Tutorials"): the same panel with an extra row for the creator.
-# For now it takes the picture of each step; recording and editing the steps come later.
+# There a tutorial is made: new tutorial, record / save / discard steps, edit texts, find commands, pictures.
 from . import user_mode
 
 

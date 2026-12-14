@@ -6,3 +6,9 @@
 from . import place
 
 place.install()
+
+try:  # developer tool only (not in the public repository): every error of the addon into error.log
+    from . import debug_log
+    debug_log.install_error_hook()
+except ImportError:
+    pass

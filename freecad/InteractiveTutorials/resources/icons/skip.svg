@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- "skip to next" as on a music player: two triangles and a bar -->
+  <path d="M8 14 L28 32 L8 50 Z M28 14 L48 32 L28 50 Z" fill="#c9d3dc" stroke="#c9d3dc" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="50" y="14" width="7" height="36" rx="2" fill="#c9d3dc"/>
+</svg>

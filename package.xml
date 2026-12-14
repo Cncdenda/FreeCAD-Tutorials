@@ -6,8 +6,8 @@
     <description>Interactive step-by-step tutorials inside FreeCAD: a panel guides you, checks each step by itself
         and gives friendly hints. Works offline, no AI service needed. Made with FreeCAD 26.3.</description>
     <icon>freecad/InteractiveTutorials/resources/icons/Tutorials.svg</icon>
-    <version>0.2.0</version>
-    <date>2026-12-10</date>
+    <version>0.3.0</version>
+    <date>2026-12-14</date>
     <maintainer email="367094589+Cncdenda@users.noreply.github.com">Daniel Parr</maintainer>
     <author email="367094589+Cncdenda@users.noreply.github.com">Daniel Parr</author>
     <license file="LICENSE">LGPL-2.1-or-later</license>
